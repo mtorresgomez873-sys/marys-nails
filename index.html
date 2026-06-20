@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary's Nail's</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Mary's Nail's 💅</h1>
+    <p>Manicurista cubana en Tapachula</p>
+    <a href="#cita" class="btn">Reservar Cita</a>
+</header>
+
+<section class="servicios">
+    <h2>Servicios</h2>
+
+    <div class="card">💅 Uñas Acrílicas</div>
+    <div class="card">✨ Gel Semipermanente</div>
+    <div class="card">🦶 Pedicure Spa</div>
+    <div class="card">🎨 Diseños Personalizados</div>
+</section>
+
+<section class="galeria">
+    <h2>Galería</h2>
+
+    <img src="https://picsum.photos/300/300?1">
+    <img src="https://picsum.photos/300/300?2">
+    <img src="https://picsum.photos/300/300?3">
+    <img src="https://picsum.photos/300/300?4">
+</section>
+
+<section id="cita" class="cita">
+    <h2>Agenda tu cita</h2>
+
+    <input type="text" id="nombre" placeholder="Tu nombre">
+
+    <select id="servicio">
+        <option>Uñas Acrílicas</option>
+        <option>Gel Semipermanente</option>
+        <option>Pedicure Spa</option>
+        <option>Diseño Personalizado</option>
+    </select>
+
+    <input type="date" id="fecha">
+    <input type="time" id="hora">
+
+    <button onclick="enviarWhatsApp()">
+        Reservar por WhatsApp
+    </button>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
